@@ -1,25 +1,26 @@
-# Grok Flashcards
+# Grok Pro Flashcards
 
-Cards Against Humanity style flashcard app for learning Grok tips, official Grok University content, and real-world use cases.
+Cards Against Humanity style flashcard app for becoming a **Grok pro**.
+
+**Live:** https://mbcnetwork.github.io/grok-flashcards/
 
 ## Features
-- CAH aesthetic: black background, bold white/black cards, Helvetica-style heavy font
-- Incorrect answers go to the back of the stack for review
-- Starts easy, progresses to medium and hard
-- Multiple choice and flip cards
-- Progress tracker (correct, missed, streak, level, progress bar) saved in localStorage
-- Real scenarios: real estate agent using Grok Bots for X (content, monitoring, sentiment, routines)
-- Royalty-free EDM focus music (Pixabay) plays on completion or via toggle
-- Tips sourced from X users and official learn.grok.com (Grok Bot Best Practices, AI Foundations, etc.)
+- Incorrect answers go to the back of the stack
+- Progressive difficulty: Easy → Medium → Hard → Pro
+- Category filters: All, Bots & Teams, Research, Content, Outreach, Creative (Images/Video/Music/Art), Automation, Prompting
+- Progress tracker with localStorage
+- Multiple choice + flip cards
+- Real scenarios (real estate bots, marketing teams, etc.)
+- Royalty-free EDM focus music on completion
+- Tips from X power users + official Grok University (learn.grok.com)
 
-## Live
-Once GitHub Pages is enabled on the main branch, visit:
-https://MBCNETWORK.github.io/grok-flashcards/
+## Categories
+- **Bots & Teams**: One job per bot, briefing, marketing teams, audits
+- **Research**: Live X search, outliers, DeepSearch, fact vs opinion
+- **Content**: Voice matching, GROK-IT, avoiding AI tells, content teams
+- **Outreach**: Approval workflows, real estate examples, marketing structures
+- **Creative**: Imagine images/video formulas, camera moves, sound, consistency
+- **Automation**: Skills, quiet routines, event triggers, approvals
+- **Prompting**: Directness, self-critique, context, multi-model workflows
 
-## How to use
-1. Clone or download
-2. Open index.html
-3. Or enable GitHub Pages in repo Settings → Pages → main branch / root
-
-Music credit: Pixabay royalty-free EDM tracks.
-Official Grok University: https://learn.grok.com
+Enable GitHub Pages on main branch / root if not already live.
