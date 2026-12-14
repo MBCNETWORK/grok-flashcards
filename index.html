@@ -1,66 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grok Pro Flashcards | Become a Grok Expert</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Grok Deck is a flashcard trainer for running a team of bots: one job each, clear routines, and a human who still approves the send.">
+  <title>Grok Deck</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23000'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="container">
-  <header>
-    <h1>GROK PRO FLASHCARDS</h1>
-    <p class="subtitle">From noob to pro. Tips from X + official Grok University.</p>
-  </header>
-
-  <div class="categories">
-    <button class="cat-btn active" data-cat="all">ALL</button>
-    <button class="cat-btn" data-cat="bots">BOTS & TEAMS</button>
-    <button class="cat-btn" data-cat="research">RESEARCH</button>
-    <button class="cat-btn" data-cat="content">CONTENT</button>
-    <button class="cat-btn" data-cat="outreach">OUTREACH</button>
-    <button class="cat-btn" data-cat="creative">CREATIVE</button>
-    <button class="cat-btn" data-cat="automation">AUTOMATION</button>
-    <button class="cat-btn" data-cat="prompting">PROMPTING</button>
-  </div>
-
-  <div class="tracker">
-    <div class="stat"><span id="correct">0</span> Correct</div>
-    <div class="stat"><span id="incorrect">0</span> Missed</div>
-    <div class="stat"><span id="streak">0</span> Streak</div>
-    <div class="stat"><span id="remaining">0</span> Left</div>
-    <div class="stat"><span id="level">Easy</span> Level</div>
-  </div>
-
-  <div class="progress-bar"><div id="progress" class="progress-fill"></div></div>
-
-  <div id="card-container" class="card-container">
-    <div id="card" class="card white-card">
-      <div class="card-content" id="card-content">Loading...</div>
-      <div class="options" id="options"></div>
-      <div class="card-actions" id="actions"></div>
-    </div>
-  </div>
-
-  <div class="controls">
-    <button id="start-btn" class="btn">START SESSION</button>
-    <button id="music-btn" class="btn">PLAY EDM FOCUS</button>
-    <button id="reset-btn" class="btn">RESET PROGRESS</button>
-  </div>
-
-  <div id="completion" class="completion hidden">
-    <h2>SESSION COMPLETE</h2>
-    <p>You crushed it. Pro level. Time for the drop.</p>
-    <audio id="victory-audio" src="https://cdn.pixabay.com/audio/2024/07/29/audio_4e09b35d5b.mp3" loop></audio>
-  </div>
-
-  <footer>
-    <p>Deep research from X power users + official <a href="https://learn.grok.com" target="_blank">Grok University</a> (learn.grok.com)</p>
-    <p>Categories: Marketing Teams, Outreach, Research, Content, Bots, Creative (Images/Video/Music/Art), Automation, Prompting.</p>
-    <p>Royalty-free EDM focus music from Pixabay. Incorrect answers go to the back.</p>
-  </footer>
-</div>
-
-<script src="script.js"></script>
+  <div id="app"></div>
+  <p id="live" class="sr" aria-live="polite"></p>
+  <noscript>
+    <p class="noscript">Grok Deck needs JavaScript. It runs in the browser and keeps progress on this device.</p>
+  </noscript>
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
