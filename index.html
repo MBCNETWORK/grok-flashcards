@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grok Flashcards | Cards Against Humanity Style</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>GROK FLASHCARDS</h1>
+    <p class="subtitle">Learn Grok. Master the tips. Get based.</p>
+  </header>
+
+  <div class="tracker">
+    <div class="stat"><span id="correct">0</span> Correct</div>
+    <div class="stat"><span id="incorrect">0</span> Missed</div>
+    <div class="stat"><span id="streak">0</span> Streak</div>
+    <div class="stat"><span id="remaining">0</span> Left</div>
+    <div class="stat"><span id="level">Easy</span> Level</div>
+  </div>
+
+  <div class="progress-bar"><div id="progress" class="progress-fill"></div></div>
+
+  <div id="card-container" class="card-container">
+    <div id="card" class="card white-card">
+      <div class="card-content" id="card-content">Loading...</div>
+      <div class="options" id="options"></div>
+      <div class="card-actions" id="actions"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="start-btn" class="btn">START SESSION</button>
+    <button id="music-btn" class="btn">PLAY EDM FOCUS</button>
+    <button id="reset-btn" class="btn">RESET PROGRESS</button>
+  </div>
+
+  <div id="completion" class="completion hidden">
+    <h2>SESSION COMPLETE</h2>
+    <p>You crushed it. Time for the drop.</p>
+    <audio id="victory-audio" src="https://cdn.pixabay.com/audio/2024/07/29/audio_4e09b35d5b.mp3" loop></audio>
+  </div>
+
+  <footer>
+    <p>Tips pulled from X users + official <a href="https://learn.grok.com" target="_blank">Grok University</a> (learn.grok.com)</p>
+    <p>Royalty-free EDM focus music from Pixabay. Real scenarios included.</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
